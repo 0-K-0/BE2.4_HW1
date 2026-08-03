@@ -43,7 +43,7 @@ deleteRestaurantById("6a616a5d6c02f24234f8ee9e");
 //2
 const deleteRestaurantByName = async (restaurant_name) => {
   const delete_Restaurant =
-    await RestaurantsModel.findOneAndDelete(restaurant_name);
+    await RestaurantsModel.findOneAndDelete({name:restaurant_name});
   console.log("Deleted!--", delete_Restaurant);
 };
 deleteRestaurantByName("New Restaurant");
